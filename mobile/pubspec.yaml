@@ -1,0 +1,51 @@
+name: mobile
+description: "Cafe Shop POS - Flutter UI Mock (Fabi style)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # State management
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+
+  # Networking
+  dio: ^5.5.0
+
+  # Routing
+  go_router: ^14.1.1
+
+  # Date & format utilities
+  intl: ^0.19.0
+
+  # JSON serialization (nếu bạn mở rộng model)
+  json_annotation: ^4.9.0
+
+  # Loading / feedback
+  flutter_easyloading: ^3.0.5
+
+dev_dependencies:
+  badges: ^3.1.2
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.9.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
